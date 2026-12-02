@@ -1,0 +1,139 @@
+/* ------------------------------------------------------------------------WHOLE SITE APPLICATION */
+body {
+    margin: 0;
+    background-color:#FDF6F4;
+    color: #333333;
+    font-family: "Plus Jakarta Sans";
+}
+
+h1,
+h2,
+h3 {
+font-family: "Newsreader";
+}
+
+main {
+    min-height: 70vh;
+}
+/* -----------------------------------------------------------------------NAV */
+.navbar-nav .nav-link.active {
+    color: #B77B83;
+    border-bottom: 2px solid #B77B83;
+}
+
+.navigation {
+    background-color: #F3DDD8 ;
+}
+
+/* -----------------------------------------------------------------------HERO HOME PAGE */
+.btn {
+    background-color: #B77B83;
+}
+
+.hero-img {
+    border-right:1rem solid #EED6D0;
+    object-fit: contain;
+    width: 100%;
+    height: auto;
+}
+
+h1 {
+    font: size 7rem;
+}
+
+/* -------------------------------------------------------------------------ABOUT PAGE */
+.resume {
+    background-color: #F3DDD8;
+    padding: 1rem;
+}
+
+/* ----------------------------------------------------------------------FOOTER FOR ALL*/
+.site-footer {
+    padding: 2rem 0;
+    background-color: #F3DDD8;
+}
+
+.footer-name {
+    font-size: 2.5rem;
+}
+
+.footer-position {
+    font-weight: bold;
+    font-size: medium;
+}
+
+.footer-links {
+    text-align: right;
+}
+
+.footer-middle {
+    text-align: center;
+    font-size: medium;
+}
+
+/* ------------------------------------------------------------------------PROJECT CARDS */
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    object-position: center;
+background-color: #F9EAE6;
+border: 2px solid #EED6D0;
+border-bottom: 0;
+}
+
+.card-body {
+    background-color: #F9EAE6;
+    border: 2px solid #EED6D0;
+    border-top: 0;
+    padding: 1rem 2rem .5rem 2rem;
+}
+
+.pub-wrk{
+    background-color: #F9EAE6;
+    padding: 1rem;
+    border: 2px solid #EED6D0;
+}
+
+/* ---------------------------------------------------------------------------HOVER FEATURE */
+
+a:hover {
+    color: #F9EAE6; 
+  }
+.btn:hover {
+ background-color: #F9EAE6;
+ color: #333333;
+ border: 2px solid #B77B83;
+}
+
+.btn {
+    border: 2px solid #EED6D0;
+}
+
+
+/* Color Palette
+Background #FDF6F4
+
+Secondary Surface #FAF8F5
+
+Primary Text #333333
+
+Primary Accent #B77B83
+
+Subtle Border / Divider #F2DFDA
+
+Container Fill #F9EAE6
+Container Border #EED6D0
+*/
+
+/* Fonts: 
+Body: Plus Jakarta Sans
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+
+Headings: Newsreader
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+*/
