@@ -1,0 +1,52 @@
+=================================================================================
+IMAGE CREDITS
+Last Updated September 2026
+=================================================================================
+
+HOME PAGE
+
+Image: Interior
+Filename: interior.jpg
+Creator: <a href="https://unsplash.com/@yutaka_toshiro_236?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">BanhKem 236</a>
+Source: <a href="https://unsplash.com/photos/cozy-cafe-interior-with-bookshelves-and-seating-areas-xoKbH8VERR0?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+License: Unsplash
+Used on: index.html
+
+Image: Nook
+Filename: nook.jpg
+Creator: <a href="https://unsplash.com/@lessmondays?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Ionut Vlad</a>
+Source: <a href="https://unsplash.com/photos/cozy-armchair-coffee-and-cake-in-a-warm-inviting-room-iL9Ucm18HCE?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+License: Unsplash
+Used on: index.html
+
+
+OFFERINGS PAGE
+
+Image: tea
+Filename: tea.jpg
+Creator: <a href="https://unsplash.com/@niiaramirez?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Nia Ramirez</a>
+Source: <a href="https://unsplash.com/photos/pink-and-yellow-flowers-with-green-leaves-N0At97F_c0Y?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+License: Unsplash
+Used on: offerings.html
+
+Image: Book
+Filename: book.jpg
+Creator: <a href="https://unsplash.com/@sixteenmilesout?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Sixteen Miles Out</a>
+Source: <a href="https://unsplash.com/photos/selective-focus-photography-of-purple-flowers-on-closed-book-riFTrh0K4pg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+License: Unsplash
+Used on: offerings.html
+
+
+
+
+
+
+
+
+USE FOR COPYING
+Image: Interior
+Filename: reading-nook.jpg
+Creator: [Creator’s name]
+Source: [Original source]
+License: [License or provided classroom use]
+Used on: index.html

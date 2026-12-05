@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshops | Fresno Design Exchange</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar conference-navbar" aria-label="Primary navigation">
+        <div class="container d-flex flex-wrap gap-3">
+
+            <a class="navbar-brand" href="index.html">
+                Fresno Design Exchange
+            </a>
+
+            <ul class="navbar-nav flex-row flex-wrap gap-3 ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Schedule</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="workshops.html">
+                        Workshops
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+
+    <header class="workshops-header">
+
+        <!-- Bootstrap container -->
+        <div class="container">
+
+            <p class="workshops-eyebrow">Learn · Create · Connect</p>
+
+            <h1>Creative Workshops</h1>
+
+            <p class="workshops-introduction">
+                Explore three beginner-friendly sessions about color, typography, and responsive design.
+            </p>
+
+        </div>
+    </header>
+
+
+    <main>
+
+
+        <section
+        class="workshops-section"
+        aria-labelledby="workshops-heading">
+    
+        <!-- Bootstrap container -->
+        <div class="container">
+    
+            <div class="workshops-heading">
+                <p class="section-label">Upcoming Sessions</p>
+    
+                <h2 id="workshops-heading">Choose Your Workshop</h2>
+    
+                <p>Each workshop includes guided practice, discussion, and time to build something of your own.</p>
+            </div>
+    
+            <!-- Bootstrap row and gutter classes -->
+            <div class="row g-4 mb-4">
+                <!-- Responsive column -->
+                <div class="col-12 col-md-4">
+                    <!-- Card -->
+                    <article class="card workshop-card h-100">
+    
+                        <!-- Flexbox classes -->
+                        <div class="card-body flex-column d-flex">
+    
+                            <!-- Badge classes -->
+                            <span class="badge badge text-bg-primary align-self-start mb-3">Beginner</span>
+    
+                            <p class="workshop-meta">9:00 a.m. · Studio A</p>
+    
+                            <!-- Card title -->
+                            <h3 class="card-title">Designing with Color</h3>
+    
+                            <!-- Card text -->
+                            <p class="card-text">Explore how palette, contrast, and hierarchy work together to create clear and expressive designs.</p>
+    
+                            <!-- Button and alignment classes -->
+                            <a class="workshop-button btn btn-primary mt-auto align-self-start" href="#registration">View Color Workshop</a>
+    
+                        </div>
+                    </article>
+                </div> <!-- END responsive column -->
+    
+    
+                <!-- Responsive column -->
+                <div class="col-12 col-md-4">
+    
+                    <!-- Card -->
+                    <article class="card workshop-card h-100">
+    
+                        <!-- Flexbox classes -->
+                        <div class="card-body flex-column d-flex">
+    
+                            <!-- Badge -->
+                            <span class="badge badge text-bg-secondary align-self-start mb-3">
+                                Popular
+                            </span>
+    
+                            <p class="workshop-meta">11:30 a.m. · Studio B</p>
+    
+                            <!-- Card title -->
+                            <h3 class="card-title">Accessible Typography</h3>
+    
+                            <!-- Card text -->
+                            <p class="card-text">Practice selecting readable type, building hierarchy, and using spacing to support different readers.</p>
+    
+                            <!-- Button -->
+                            <a class="workshop-button btn btn-secondary mt-auto align-self-start" href="#registration">View Type Workshop</a>
+    
+                        </div>
+                    </article>
+                </div> <!-- END responsive column -->
+    
+                <!-- Responsive column -->
+                <div class="col-12 col-md-4">
+    
+                    <!-- Card -->
+                    <article class="card workshop-card h-100">
+    
+                        <!-- Flexbox classes -->
+                        <div class="card-body flex-column d-flex">
+    
+                            <!-- Badge -->
+                            <span class="badge badge text-bg-success align-self-start mb-3">New</span>
+    
+                            <p class="workshop-meta">2:00 p.m. · Studio C</p>
+    
+                            <!-- Card title -->
+                            <h3 class="card-title">Responsive by Design</h3>
+    
+                            <!-- Card text -->
+                            <p class="card-text">Turn one content plan into layouts that remain organized and usable across different screen sizes.</p>
+    
+                            <!-- Button and alignment classes -->
+                            <a class="workshop-button btn btn-success mt-auto align-self-start" href="#registration">View Responsive Workshop</a>
+    
+                        </div>
+                    </article>
+                </div> <!-- END responsive column -->
+            </div> <!-- END Bootstrap row -->
+        </div>
+    </section>
+    
+
+        <section
+            class="registration-section"
+            id="registration"
+            aria-labelledby="registration-heading">
+
+            <!-- Add container and text-alignment classes here. -->
+            <div class="container text-center">
+
+                <p class="workshops-eyebrow">Save Your Seat</p>
+
+                <h2 id="registration-heading">Ready to Make Something?</h2>
+
+                <p class="registration-text">
+                    Select a workshop during registration.
+                    Materials are included, and no previous
+                    design experience is required.
+                </p>
+
+                <!-- button -->
+                <a class="registration-button btn btn-light" href="mailto:hello@example.com">
+                    Contact the Workshop Team
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>
+                Fresno Design Exchange · Learn · Create · Connect
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

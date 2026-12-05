@@ -1,0 +1,275 @@
+/* ========================================
+   FRESNO DESIGN EXCHANGE
+   CUSTOM STYLES
+   ======================================== */
+
+body {
+    margin: 0;
+    background-color: #f7f2e8;
+    color: #24344d;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.site-header {
+    padding: 3rem 1.5rem;
+    background-color: #24344d;
+    color: #ffffff;
+    text-align: center;
+}
+
+.site-header h1 {
+    max-width: 12ch;
+    margin: 0 auto 1rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.5rem, 7vw, 4.75rem);
+    line-height: 1;
+}
+
+.site-header p {
+    max-width: 45rem;
+    margin: 0 auto 1rem;
+}
+
+.eyebrow {
+    color: #f6c453;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.event-details {
+    color: #d8e2ef;
+    font-weight: bold;
+}
+
+main {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.schedule-introduction {
+    max-width: 45rem;
+    margin-bottom: 2rem;
+}
+
+.schedule-introduction h2 {
+    margin-top: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2rem;
+}
+
+.session-card {
+    height: 100%;
+    background-color: #ffffff;
+    border: 0.15rem solid #24344d;
+    border-radius: 0.75rem;
+    box-shadow: 0.35rem 0.35rem 0 #f6c453;
+}
+
+.session-card h2,
+.session-card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.session-card h2 {
+    margin: 0 0 0.5rem;
+    color: #a63d40;
+    font-size: 1.5rem;
+}
+
+.session-card h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.15rem;
+}
+
+.session-card p:last-child {
+    margin-bottom: 0;
+}
+
+.session-time {
+    margin-top: 0;
+    color: #a63d40;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.speaker {
+    font-weight: bold;
+}
+
+.keynote-card,
+.closing-card {
+    background-color: #e8f0f2;
+}
+
+.site-footer {
+    padding: 1.5rem;
+    background-color: #a63d40;
+    color: #ffffff;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    font-weight: bold;
+}
+
+/* ========================================
+   SHARED NAVIGATION
+   ======================================== */
+
+   .conference-navbar {
+    background-color: #fffdf8;
+    border-bottom: 0.2rem solid #f6c453;
+}
+
+.conference-navbar .navbar-brand {
+    color: #24344d;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: bold;
+}
+
+.conference-navbar .nav-link {
+    color: #24344d;
+    font-weight: bold;
+}
+
+.conference-navbar .nav-link:hover,
+.conference-navbar .nav-link:focus,
+.conference-navbar .nav-link.active {
+    color: #a63d40;
+}
+
+/* ========================================
+   WORKSHOPS PAGE HEADER
+   ======================================== */
+
+   .workshops-header {
+    padding: 5rem 0;
+    background-color: #24344d;
+    color: #ffffff;
+}
+
+.workshops-header h1 {
+    max-width: 10ch;
+    margin: 0 0 1rem;
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.75rem, 8vw, 5rem);
+    line-height: 1;
+}
+
+.workshops-introduction {
+    max-width: 42rem;
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+.workshops-eyebrow,
+.section-label {
+    color: #f6c453;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.section-label {
+    color: #a63d40;
+}
+
+
+/* ========================================
+   WORKSHOP CARDS
+   ======================================== */
+
+.workshops-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.workshops-heading {
+    max-width: 44rem;
+    margin-bottom: 2rem;
+}
+
+.workshops-heading h2 {
+    margin-top: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.workshop-card {
+    overflow: hidden;
+    background-color: #fffdf8;
+    border: 0.15rem solid #24344d;
+    border-radius: 0.75rem;
+    box-shadow: 0.4rem 0.4rem 0 #f6c453;
+}
+
+.workshop-card .card-body {
+    padding: 1.5rem;
+}
+
+.workshop-card .card-title {
+    color: #a63d40;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+}
+
+.workshop-card .card-text {
+    margin-bottom: 1.5rem;
+}
+
+.workshop-meta {
+    margin-bottom: 0.5rem;
+    color: #24344d;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.workshop-button {
+    background-color: #a63d40;
+    border-color: #a63d40;
+    font-weight: bold;
+}
+
+.workshop-button:hover,
+.workshop-button:focus {
+    background-color: #7f2e31;
+    border-color: #7f2e31;
+}
+
+
+/* ========================================
+   REGISTRATION SECTION
+   ======================================== */
+
+.registration-section {
+    padding: 4.5rem 0;
+    margin-bottom: -3rem;
+    background-color: #3f715f;
+    color: #ffffff;
+}
+
+.registration-section h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.registration-text {
+    max-width: 42rem;
+    margin: 0 auto 1.5rem;
+}
+
+.registration-button {
+    color: #24344d;
+    font-weight: bold;
+}

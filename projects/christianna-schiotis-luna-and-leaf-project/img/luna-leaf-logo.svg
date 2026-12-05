@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="title desc">
+  <title id="title">Luna &amp; Leaf Books and Tea</title>
+  <desc id="desc">A cream and gold typographic logo with a crescent moon and leaf motif.</desc>
+  <rect width="360" height="120" fill="#1f2d26"/>
+  <path d="M47 26a27 27 0 1 0 23 43 23 23 0 1 1-23-43Z" fill="#c49a57"/>
+  <path d="M80 65c20-29 42-13 42-13-18 2-24 15-25 28-7-7-12-12-17-15Z" fill="#f0d59d"/>
+  <text x="135" y="58" fill="#fffaf0" font-family="Georgia, serif" font-size="27" font-weight="700">Luna &amp; Leaf</text>
+  <text x="138" y="82" fill="#f0d59d" font-family="Arial, sans-serif" font-size="12" letter-spacing="3">BOOKS &amp; TEA</text>
+</svg>
